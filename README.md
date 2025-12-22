@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hey! 🦥
 
-<!--
-**jferperez27/jferperez27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Juan, a Junior at Brown University concentrating in Computer Science and Political Science.
 
-Here are some ideas to get you started:
+My main tech stack is python, java, c, c++, and typescript.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests include ai and full-stack projects, however I'm currently exploring a new-found passion in low-level systems!
+
+Fun Facts:
+
+- I play trumpet in a mariachi group
+- I'm currently trying to get better at guitar
+- As i'm writing this im realizing I'm more involved in music than i originally thought
+- I'm an avid pokemon fan (was ranked #1 in the world in competitive VGC for a solid day)

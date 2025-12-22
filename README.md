@@ -11,4 +11,4 @@ Fun Facts:
 - I play trumpet in my university mariachi group
 - I'm currently trying to get better at guitar
 - As i'm writing this im realizing I'm more involved in music than i originally thought
-- I'm an avid pokemon fan (was ranked #1 in the world in competitive VGC for a solid day)
+- I'm an avid pokemon fan (specifically competitive VGC, one day i'll attend an in-person competition 😿)

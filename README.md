@@ -1,13 +1,11 @@
 ## Hey! 🦥
 
-I'm Juan, a Junior at Brown University concentrating in Computer Science and Political Science.
+I'm Juan, a Senior at Brown University concentrating in Computer Science and Political Science.
 
-My main tech stack is python, golang, c, c++, and typescript.
-
-I love low-level programming.
+My main tech stack is python, java, golang, c, and c++.
 
 Fun Facts:
 
-- I play trumpet in my university mariachi group
-- I produce music! (I play acoustic 6 string and 12 string alongside bass guitar)
-- I'm an avid pokemon fan (specifically competitive VGC, one day i'll attend an in-person competition 😿)
+- Huge poker nerd.
+- I produce music in my free time!
+- Former competitive PKMN VGC enthusiast.
